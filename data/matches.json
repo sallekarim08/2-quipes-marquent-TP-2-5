@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:34:08.484Z",
+  "updatedAt": "2026-12-04T20:28:47.712Z",
   "teams": [
     {
       "name": "Arsenal",
@@ -3209,43 +3209,6 @@
     },
     {
       "league": "La Liga",
-      "home": "Alavés",
-      "away": "Espanyol",
-      "date": "2026-12-04T20:00:00Z",
-      "home_p": {
-        "name": "Alavés",
-        "league": "La Liga",
-        "n": 14,
-        "avgScored": 1.43,
-        "avgConceded": 1.36,
-        "avgGoalsMatch": 2.79,
-        "pctScored": 79,
-        "pctConceded": 71,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": false,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "away_p": {
-        "name": "Espanyol",
-        "league": "La Liga",
-        "n": 14,
-        "avgScored": 1,
-        "avgConceded": 1,
-        "avgGoalsMatch": 2,
-        "pctScored": 79,
-        "pctConceded": 57,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": false,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "attackVsLeaky": false,
-      "certainGoal": false,
-      "bttsOver25": false
-    },
-    {
-      "league": "La Liga",
       "home": "Santander",
       "away": "Deportivo",
       "date": "2026-12-05T13:00:00Z",
@@ -3983,43 +3946,6 @@
       "attackVsLeaky": false,
       "certainGoal": false,
       "bttsOver25": false
-    },
-    {
-      "league": "Serie A",
-      "home": "Bologna",
-      "away": "Roma",
-      "date": "2026-12-04T19:45:00Z",
-      "home_p": {
-        "name": "Bologna",
-        "league": "Serie A",
-        "n": 13,
-        "avgScored": 1.31,
-        "avgConceded": 1.15,
-        "avgGoalsMatch": 2.46,
-        "pctScored": 69,
-        "pctConceded": 85,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": false,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "away_p": {
-        "name": "Roma",
-        "league": "Serie A",
-        "n": 13,
-        "avgScored": 3.08,
-        "avgConceded": 0.85,
-        "avgGoalsMatch": 3.92,
-        "pctScored": 92,
-        "pctConceded": 46,
-        "marqueBeaucoup": true,
-        "encaisseBeaucoup": false,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "attackVsLeaky": false,
-      "certainGoal": false,
-      "bttsOver25": true
     },
     {
       "league": "Serie A",
@@ -5503,43 +5429,6 @@
     },
     {
       "league": "Ligue 1",
-      "home": "Toulouse",
-      "away": "PSG",
-      "date": "2026-12-04T19:45:00Z",
-      "home_p": {
-        "name": "Toulouse",
-        "league": "Ligue 1",
-        "n": 12,
-        "avgScored": 1.58,
-        "avgConceded": 1.42,
-        "avgGoalsMatch": 3,
-        "pctScored": 67,
-        "pctConceded": 83,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": false,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "away_p": {
-        "name": "PSG",
-        "league": "Ligue 1",
-        "n": 12,
-        "avgScored": 2.25,
-        "avgConceded": 1,
-        "avgGoalsMatch": 3.25,
-        "pctScored": 100,
-        "pctConceded": 67,
-        "marqueBeaucoup": true,
-        "encaisseBeaucoup": false,
-        "marqueToujours": true,
-        "encaisseToujours": false
-      },
-      "attackVsLeaky": false,
-      "certainGoal": false,
-      "bttsOver25": true
-    },
-    {
-      "league": "Ligue 1",
       "home": "Lille",
       "away": "Auxerre",
       "date": "2026-12-05T16:15:00Z",
@@ -6164,43 +6053,6 @@
         "encaisseToujours": false
       },
       "attackVsLeaky": false,
-      "certainGoal": false,
-      "bttsOver25": true
-    },
-    {
-      "league": "Eredivisie",
-      "home": "Telstar",
-      "away": "Groningen",
-      "date": "2026-12-04T19:00:00Z",
-      "home_p": {
-        "name": "Telstar",
-        "league": "Eredivisie",
-        "n": 14,
-        "avgScored": 1.36,
-        "avgConceded": 2.07,
-        "avgGoalsMatch": 3.43,
-        "pctScored": 64,
-        "pctConceded": 93,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": true,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "away_p": {
-        "name": "Groningen",
-        "league": "Eredivisie",
-        "n": 14,
-        "avgScored": 2.21,
-        "avgConceded": 2.29,
-        "avgGoalsMatch": 4.5,
-        "pctScored": 100,
-        "pctConceded": 93,
-        "marqueBeaucoup": true,
-        "encaisseBeaucoup": true,
-        "marqueToujours": true,
-        "encaisseToujours": false
-      },
-      "attackVsLeaky": true,
       "certainGoal": false,
       "bttsOver25": true
     },
@@ -6835,43 +6687,6 @@
     },
     {
       "league": "Primeira Liga",
-      "home": "Sporting CP",
-      "away": "Marítimo",
-      "date": "2026-12-04T20:15:00Z",
-      "home_p": {
-        "name": "Sporting CP",
-        "league": "Primeira Liga",
-        "n": 12,
-        "avgScored": 2,
-        "avgConceded": 1.08,
-        "avgGoalsMatch": 3.08,
-        "pctScored": 92,
-        "pctConceded": 67,
-        "marqueBeaucoup": true,
-        "encaisseBeaucoup": false,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "away_p": {
-        "name": "Marítimo",
-        "league": "Primeira Liga",
-        "n": 11,
-        "avgScored": 0.91,
-        "avgConceded": 2.09,
-        "avgGoalsMatch": 3,
-        "pctScored": 73,
-        "pctConceded": 91,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": true,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "attackVsLeaky": true,
-      "certainGoal": false,
-      "bttsOver25": true
-    },
-    {
-      "league": "Primeira Liga",
       "home": "CD Nacional",
       "away": "SL Benfica",
       "date": "2026-12-05T15:30:00Z",
@@ -7496,43 +7311,6 @@
         "encaisseToujours": false
       },
       "attackVsLeaky": false,
-      "certainGoal": false,
-      "bttsOver25": true
-    },
-    {
-      "league": "Championship",
-      "home": "Sheffield Utd",
-      "away": "West Ham",
-      "date": "2026-12-04T20:00:00Z",
-      "home_p": {
-        "name": "Sheffield Utd",
-        "league": "Championship",
-        "n": 7,
-        "avgScored": 1.71,
-        "avgConceded": 1,
-        "avgGoalsMatch": 2.71,
-        "pctScored": 100,
-        "pctConceded": 71,
-        "marqueBeaucoup": true,
-        "encaisseBeaucoup": false,
-        "marqueToujours": true,
-        "encaisseToujours": false
-      },
-      "away_p": {
-        "name": "West Ham",
-        "league": "Championship",
-        "n": 7,
-        "avgScored": 1.29,
-        "avgConceded": 1.86,
-        "avgGoalsMatch": 3.14,
-        "pctScored": 86,
-        "pctConceded": 86,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": true,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "attackVsLeaky": true,
       "certainGoal": false,
       "bttsOver25": true
     },
