@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:24:36.143Z",
+  "updatedAt": "2026-12-09T20:10:32.324Z",
   "teams": [
     {
       "name": "Arsenal",
@@ -3204,43 +3204,6 @@
         "encaisseToujours": false
       },
       "attackVsLeaky": true,
-      "certainGoal": false,
-      "bttsOver25": true
-    },
-    {
-      "league": "La Liga",
-      "home": "Rayo Vallecano",
-      "away": "Athletic",
-      "date": "2026-12-09T19:00:00Z",
-      "home_p": {
-        "name": "Rayo Vallecano",
-        "league": "La Liga",
-        "n": 14,
-        "avgScored": 1.29,
-        "avgConceded": 1.64,
-        "avgGoalsMatch": 2.93,
-        "pctScored": 79,
-        "pctConceded": 86,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": true,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "away_p": {
-        "name": "Athletic",
-        "league": "La Liga",
-        "n": 14,
-        "avgScored": 1.43,
-        "avgConceded": 1.14,
-        "avgGoalsMatch": 2.57,
-        "pctScored": 71,
-        "pctConceded": 64,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": false,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "attackVsLeaky": false,
       "certainGoal": false,
       "bttsOver25": true
     },
