@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:35:35.609Z",
+  "updatedAt": "2026-12-17T19:35:09.911Z",
   "teams": [
     {
       "name": "Arsenal",
@@ -3792,6 +3792,43 @@
         "pctConceded": 59,
         "marqueBeaucoup": true,
         "encaisseBeaucoup": false,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "attackVsLeaky": false,
+      "certainGoal": false,
+      "bttsOver25": false
+    },
+    {
+      "league": "La Liga",
+      "home": "Getafe",
+      "away": "Levante",
+      "date": "2026-12-20T17:30:00Z",
+      "home_p": {
+        "name": "Getafe",
+        "league": "La Liga",
+        "n": 16,
+        "avgScored": 0.5,
+        "avgConceded": 1.63,
+        "avgGoalsMatch": 2.13,
+        "pctScored": 38,
+        "pctConceded": 81,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": true,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "away_p": {
+        "name": "Levante",
+        "league": "La Liga",
+        "n": 16,
+        "avgScored": 1.38,
+        "avgConceded": 1.88,
+        "avgGoalsMatch": 3.25,
+        "pctScored": 69,
+        "pctConceded": 81,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": true,
         "marqueToujours": false,
         "encaisseToujours": false
       },
