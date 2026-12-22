@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:40:22.684Z",
+  "updatedAt": "2026-12-22T20:44:44.156Z",
   "teams": [
     {
       "name": "Arsenal",
@@ -4944,43 +4944,6 @@
       },
       "attackVsLeaky": false,
       "certainGoal": true,
-      "bttsOver25": true
-    },
-    {
-      "league": "Primeira Liga",
-      "home": "Braga",
-      "away": "Acad. Viseu",
-      "date": "2026-12-22T18:45:00Z",
-      "home_p": {
-        "name": "Braga",
-        "league": "Primeira Liga",
-        "n": 14,
-        "avgScored": 1.36,
-        "avgConceded": 1.21,
-        "avgGoalsMatch": 2.57,
-        "pctScored": 86,
-        "pctConceded": 64,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": false,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "away_p": {
-        "name": "Acad. Viseu",
-        "league": "Primeira Liga",
-        "n": 14,
-        "avgScored": 1.29,
-        "avgConceded": 1.36,
-        "avgGoalsMatch": 2.64,
-        "pctScored": 79,
-        "pctConceded": 86,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": false,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "attackVsLeaky": false,
-      "certainGoal": false,
       "bttsOver25": true
     },
     {
