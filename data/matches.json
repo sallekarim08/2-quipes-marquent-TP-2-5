@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:26:56.585Z",
+  "updatedAt": "2026-12-25T01:09:00.376Z",
   "teams": [
     {
       "name": "Arsenal",
@@ -4318,6 +4318,43 @@
       "bttsOver25": true
     },
     {
+      "league": "La Liga",
+      "home": "Elche",
+      "away": "Getafe",
+      "date": "2027-01-08T20:00:00Z",
+      "home_p": {
+        "name": "Elche",
+        "league": "La Liga",
+        "n": 17,
+        "avgScored": 1,
+        "avgConceded": 1.65,
+        "avgGoalsMatch": 2.65,
+        "pctScored": 53,
+        "pctConceded": 76,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": true,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "away_p": {
+        "name": "Getafe",
+        "league": "La Liga",
+        "n": 17,
+        "avgScored": 0.53,
+        "avgConceded": 1.53,
+        "avgGoalsMatch": 2.06,
+        "pctScored": 41,
+        "pctConceded": 76,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": false,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "attackVsLeaky": false,
+      "certainGoal": false,
+      "bttsOver25": false
+    },
+    {
       "league": "Serie A",
       "home": "Cagliari",
       "away": "Genoa",
@@ -5058,6 +5095,43 @@
       "bttsOver25": false
     },
     {
+      "league": "Bundesliga",
+      "home": "Dortmund",
+      "away": "Mainz",
+      "date": "2027-01-08T19:30:00Z",
+      "home_p": {
+        "name": "Dortmund",
+        "league": "Bundesliga",
+        "n": 14,
+        "avgScored": 1.64,
+        "avgConceded": 0.93,
+        "avgGoalsMatch": 2.57,
+        "pctScored": 86,
+        "pctConceded": 50,
+        "marqueBeaucoup": true,
+        "encaisseBeaucoup": false,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "away_p": {
+        "name": "Mainz",
+        "league": "Bundesliga",
+        "n": 14,
+        "avgScored": 1.93,
+        "avgConceded": 2.14,
+        "avgGoalsMatch": 4.07,
+        "pctScored": 93,
+        "pctConceded": 79,
+        "marqueBeaucoup": true,
+        "encaisseBeaucoup": true,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "attackVsLeaky": true,
+      "certainGoal": false,
+      "bttsOver25": true
+    },
+    {
       "league": "Ligue 1",
       "home": "Brest",
       "away": "Marseille",
@@ -5388,6 +5462,43 @@
       },
       "attackVsLeaky": false,
       "certainGoal": true,
+      "bttsOver25": true
+    },
+    {
+      "league": "Eredivisie",
+      "home": "Twente",
+      "away": "Sittard",
+      "date": "2027-01-08T19:00:00Z",
+      "home_p": {
+        "name": "Twente",
+        "league": "Eredivisie",
+        "n": 16,
+        "avgScored": 2.44,
+        "avgConceded": 1.06,
+        "avgGoalsMatch": 3.5,
+        "pctScored": 94,
+        "pctConceded": 69,
+        "marqueBeaucoup": true,
+        "encaisseBeaucoup": false,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "away_p": {
+        "name": "Sittard",
+        "league": "Eredivisie",
+        "n": 17,
+        "avgScored": 1.35,
+        "avgConceded": 1.47,
+        "avgGoalsMatch": 2.82,
+        "pctScored": 82,
+        "pctConceded": 76,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": false,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "attackVsLeaky": false,
+      "certainGoal": false,
       "bttsOver25": true
     },
     {
