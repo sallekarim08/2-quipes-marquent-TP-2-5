@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:15:51.713Z",
+  "updatedAt": "2027-01-01T05:48:10.897Z",
   "teams": [
     {
       "name": "Arsenal",
@@ -3948,6 +3948,43 @@
       "bttsOver25": false
     },
     {
+      "league": "La Liga",
+      "home": "Levante",
+      "away": "Espanyol",
+      "date": "2027-01-15T20:00:00Z",
+      "home_p": {
+        "name": "Levante",
+        "league": "La Liga",
+        "n": 17,
+        "avgScored": 1.29,
+        "avgConceded": 1.82,
+        "avgGoalsMatch": 3.12,
+        "pctScored": 65,
+        "pctConceded": 82,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": true,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "away_p": {
+        "name": "Espanyol",
+        "league": "La Liga",
+        "n": 17,
+        "avgScored": 1.12,
+        "avgConceded": 1,
+        "avgGoalsMatch": 2.12,
+        "pctScored": 82,
+        "pctConceded": 59,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": false,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "attackVsLeaky": false,
+      "certainGoal": false,
+      "bttsOver25": true
+    },
+    {
       "league": "Serie A",
       "home": "Cagliari",
       "away": "Genoa",
@@ -5058,6 +5095,80 @@
       "bttsOver25": true
     },
     {
+      "league": "Serie A",
+      "home": "Parma",
+      "away": "Inter",
+      "date": "2027-01-15T17:30:00Z",
+      "home_p": {
+        "name": "Parma",
+        "league": "Serie A",
+        "n": 16,
+        "avgScored": 0.75,
+        "avgConceded": 1.88,
+        "avgGoalsMatch": 2.63,
+        "pctScored": 56,
+        "pctConceded": 81,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": true,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "away_p": {
+        "name": "Inter",
+        "league": "Serie A",
+        "n": 16,
+        "avgScored": 3,
+        "avgConceded": 1.56,
+        "avgGoalsMatch": 4.56,
+        "pctScored": 100,
+        "pctConceded": 69,
+        "marqueBeaucoup": true,
+        "encaisseBeaucoup": false,
+        "marqueToujours": true,
+        "encaisseToujours": false
+      },
+      "attackVsLeaky": true,
+      "certainGoal": false,
+      "bttsOver25": false
+    },
+    {
+      "league": "Serie A",
+      "home": "Atalanta",
+      "away": "Roma",
+      "date": "2027-01-15T19:45:00Z",
+      "home_p": {
+        "name": "Atalanta",
+        "league": "Serie A",
+        "n": 16,
+        "avgScored": 1.88,
+        "avgConceded": 1.81,
+        "avgGoalsMatch": 3.69,
+        "pctScored": 88,
+        "pctConceded": 81,
+        "marqueBeaucoup": true,
+        "encaisseBeaucoup": true,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "away_p": {
+        "name": "Roma",
+        "league": "Serie A",
+        "n": 16,
+        "avgScored": 2.56,
+        "avgConceded": 1.06,
+        "avgGoalsMatch": 3.63,
+        "pctScored": 81,
+        "pctConceded": 56,
+        "marqueBeaucoup": true,
+        "encaisseBeaucoup": false,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "attackVsLeaky": true,
+      "certainGoal": false,
+      "bttsOver25": true
+    },
+    {
       "league": "Bundesliga",
       "home": "Dortmund",
       "away": "Mainz",
@@ -5724,6 +5835,43 @@
       "bttsOver25": false
     },
     {
+      "league": "Bundesliga",
+      "home": "Stuttgart",
+      "away": "Mainz",
+      "date": "2027-01-15T19:30:00Z",
+      "home_p": {
+        "name": "Stuttgart",
+        "league": "Bundesliga",
+        "n": 14,
+        "avgScored": 1.57,
+        "avgConceded": 1.79,
+        "avgGoalsMatch": 3.36,
+        "pctScored": 79,
+        "pctConceded": 79,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": true,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "away_p": {
+        "name": "Mainz",
+        "league": "Bundesliga",
+        "n": 14,
+        "avgScored": 1.93,
+        "avgConceded": 2.14,
+        "avgGoalsMatch": 4.07,
+        "pctScored": 93,
+        "pctConceded": 79,
+        "marqueBeaucoup": true,
+        "encaisseBeaucoup": true,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "attackVsLeaky": true,
+      "certainGoal": false,
+      "bttsOver25": true
+    },
+    {
       "league": "Ligue 1",
       "home": "Brest",
       "away": "Marseille",
@@ -6054,6 +6202,43 @@
       },
       "attackVsLeaky": false,
       "certainGoal": true,
+      "bttsOver25": true
+    },
+    {
+      "league": "Ligue 1",
+      "home": "Marseille",
+      "away": "Lille",
+      "date": "2027-01-15T19:45:00Z",
+      "home_p": {
+        "name": "Marseille",
+        "league": "Ligue 1",
+        "n": 14,
+        "avgScored": 2.07,
+        "avgConceded": 1.29,
+        "avgGoalsMatch": 3.36,
+        "pctScored": 86,
+        "pctConceded": 64,
+        "marqueBeaucoup": true,
+        "encaisseBeaucoup": false,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "away_p": {
+        "name": "Lille",
+        "league": "Ligue 1",
+        "n": 14,
+        "avgScored": 1.14,
+        "avgConceded": 0.93,
+        "avgGoalsMatch": 2.07,
+        "pctScored": 86,
+        "pctConceded": 64,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": false,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "attackVsLeaky": false,
+      "certainGoal": false,
       "bttsOver25": true
     },
     {
@@ -6834,6 +7019,43 @@
       "bttsOver25": true
     },
     {
+      "league": "Primeira Liga",
+      "home": "Alverca",
+      "away": "Porto",
+      "date": "2027-01-15T20:15:00Z",
+      "home_p": {
+        "name": "Alverca",
+        "league": "Primeira Liga",
+        "n": 16,
+        "avgScored": 1.38,
+        "avgConceded": 1.38,
+        "avgGoalsMatch": 2.75,
+        "pctScored": 75,
+        "pctConceded": 94,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": false,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "away_p": {
+        "name": "Porto",
+        "league": "Primeira Liga",
+        "n": 16,
+        "avgScored": 2.56,
+        "avgConceded": 0.81,
+        "avgGoalsMatch": 3.38,
+        "pctScored": 100,
+        "pctConceded": 56,
+        "marqueBeaucoup": true,
+        "encaisseBeaucoup": false,
+        "marqueToujours": true,
+        "encaisseToujours": false
+      },
+      "attackVsLeaky": false,
+      "certainGoal": false,
+      "bttsOver25": true
+    },
+    {
       "league": "Championship",
       "home": "Millwall",
       "away": "Wolverhampton",
@@ -7274,6 +7496,43 @@
         "encaisseToujours": false
       },
       "attackVsLeaky": true,
+      "certainGoal": false,
+      "bttsOver25": true
+    },
+    {
+      "league": "Championship",
+      "home": "West Ham",
+      "away": "Swansea",
+      "date": "2027-01-15T20:00:00Z",
+      "home_p": {
+        "name": "West Ham",
+        "league": "Championship",
+        "n": 13,
+        "avgScored": 1.38,
+        "avgConceded": 1.31,
+        "avgGoalsMatch": 2.69,
+        "pctScored": 85,
+        "pctConceded": 69,
+        "marqueBeaucoup": false,
+        "encaisseBeaucoup": false,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "away_p": {
+        "name": "Swansea",
+        "league": "Championship",
+        "n": 15,
+        "avgScored": 1.73,
+        "avgConceded": 1.67,
+        "avgGoalsMatch": 3.4,
+        "pctScored": 93,
+        "pctConceded": 80,
+        "marqueBeaucoup": true,
+        "encaisseBeaucoup": true,
+        "marqueToujours": false,
+        "encaisseToujours": false
+      },
+      "attackVsLeaky": false,
       "certainGoal": false,
       "bttsOver25": true
     }
