@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:48:10.897Z",
+  "updatedAt": "2027-01-01T14:40:55.310Z",
   "teams": [
     {
       "name": "Arsenal",
@@ -7049,43 +7049,6 @@
         "marqueBeaucoup": true,
         "encaisseBeaucoup": false,
         "marqueToujours": true,
-        "encaisseToujours": false
-      },
-      "attackVsLeaky": false,
-      "certainGoal": false,
-      "bttsOver25": true
-    },
-    {
-      "league": "Championship",
-      "home": "Millwall",
-      "away": "Wolverhampton",
-      "date": "2027-01-01T12:30:00Z",
-      "home_p": {
-        "name": "Millwall",
-        "league": "Championship",
-        "n": 14,
-        "avgScored": 1.21,
-        "avgConceded": 1.5,
-        "avgGoalsMatch": 2.71,
-        "pctScored": 64,
-        "pctConceded": 93,
-        "marqueBeaucoup": false,
-        "encaisseBeaucoup": false,
-        "marqueToujours": false,
-        "encaisseToujours": false
-      },
-      "away_p": {
-        "name": "Wolverhampton",
-        "league": "Championship",
-        "n": 15,
-        "avgScored": 1.6,
-        "avgConceded": 0.87,
-        "avgGoalsMatch": 2.47,
-        "pctScored": 87,
-        "pctConceded": 60,
-        "marqueBeaucoup": true,
-        "encaisseBeaucoup": false,
-        "marqueToujours": false,
         "encaisseToujours": false
       },
       "attackVsLeaky": false,
